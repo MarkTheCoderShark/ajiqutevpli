@@ -1,6 +1,6 @@
 # Verlua — Colab batch
 
-7 notebooks for https://www.verlua.com/audit. Generated 2026-12-04T08:17:46.293Z.
+7 notebooks for https://www.verlua.com/audit. Generated 2026-12-04T08:18:00.920Z.
 
 Open a `.preview.html` to eyeball a page. The `.ipynb` is what gets published.
 
@@ -10,4 +10,4 @@ Open a `.preview.html` to eyeball a page. The `.ipynb` is what gets published.
 - verlua-mistakes-2027.ipynb
 - verlua-honest-take-2027.ipynb
 - how-to-verlua-works-2027.ipynb
-- verlua-free-estimate-2027.ipynb
+- verlua-free-audit-2027.ipynb
